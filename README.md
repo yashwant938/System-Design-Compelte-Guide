@@ -6,7 +6,7 @@ Learn to design a service, estimate what it needs, explain its guarantees, and r
 
 ## Where to start
 
-**[Watch the beginner walkthrough (3 min 16 sec)](https://yashwant938.github.io/System-Design-Compelte-Guide/walkthrough/)**. Follow a request through the browser, halve the traffic in the TinyURL calculator, and sketch how a short link finds its destination. The video has English narration, captions, and chapters. [Download the MP4](public/walkthrough/first-session.mp4?raw=1).
+**[Watch the beginner walkthrough (3 min 16 sec)](https://system-design-guide-walkthrough.vercel.app/walkthrough/)**. Follow a request through the browser, halve the traffic in the TinyURL calculator, and sketch how a short link finds its destination. The video has English narration, captions, and chapters. [Download the MP4](public/walkthrough/first-session.mp4?raw=1).
 
 - **First system design?** Open **Learn → Design your first service**. Follow a request from the network to storage, estimate a workload in the lab, then sketch a URL shortener.
 - **Preparing for a design review?** Open **Practice → Design Reviews**. Pick a case, write down your assumptions, show your arithmetic, and describe how the system fails. Compare your answer with the worked design and mark the evidence you included.
