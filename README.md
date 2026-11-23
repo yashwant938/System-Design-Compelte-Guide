@@ -6,7 +6,25 @@ Learn to design a service, estimate what it needs, explain its guarantees, and r
 
 ## Where to start
 
-**[Watch the beginner walkthrough (3 min 16 sec)](https://system-design-guide-walkthrough.vercel.app/walkthrough/)**. Follow a request through the browser, halve the traffic in the TinyURL calculator, and sketch how a short link finds its destination. The video has English narration, captions, and chapters. [Download the MP4](public/walkthrough/first-session.mp4?raw=1).
+### Complete Beginner Platform Walkthrough (3 min 04 sec)
+
+New to System Design? Watch the full narrated walkthrough of [system-design-guide.yashwant938.workers.dev](https://system-design-guide.yashwant938.workers.dev/) covering one-time setup, the 14-module HLD & LLD roadmap, interactive lessons, live Design Lab simulators, mock exams, and pre-interview cheatsheets:
+
+[![Watch the Complete Beginner Walkthrough (3:04)](docs/walkthrough/walkthrough-poster.jpg)](docs/walkthrough/system-design-guide-walkthrough.mp4)
+
+- **Watch / Download (1080p MP4):** [docs/walkthrough/system-design-guide-walkthrough.mp4](docs/walkthrough/system-design-guide-walkthrough.mp4?raw=1) · [English Captions (.vtt)](docs/walkthrough/walkthrough-captions.vtt) · [Editable Timeline (invideo)](https://invideo.io/@yashwant-118159/system-design-complete-guide-beginner-walkthrough/tree/main/seq-1.1)
+- **Focused first-session walkthrough (3 min 16 sec):** [Watch on web player](https://system-design-guide-walkthrough.vercel.app/walkthrough/) · [Download first-session MP4](public/walkthrough/first-session.mp4?raw=1)
+
+| Time | Chapter | What You'll See |
+| :--- | :--- | :--- |
+| `0:00` | **Why Visual System Design?** | Live animated request lifecycle diagram, light & dark modes |
+| `0:18` | **01 · Set Up Your Workspace** | One-time private browser setup (no email/password) + Cross-Device Sync Code |
+| `0:35` | **02 · Follow the 14-Module Roadmap** | Filtering HLD & LLD tracks across the curriculum + instant `Ctrl+K` global search |
+| `0:58` | **03 · Learn Visually, Step by Step** | Stepping through DNS → TCP/TLS → HTTP/3 QUIC, Key Ideas, Engineering Vault & tracking progress |
+| `1:26` | **04 · Experiment in the Design Lab** | Consistent Hashing Ring, Rate Limiter Arena bursts, Napkin Math Calculator & BookMyShow Seat Lock race |
+| `1:56` | **05 · Practice & 60-Day Study Plan** | 100-Q Mock Exam instant explanations, Microsoft/Google/Amazon/Meta rubrics & checkable roadmap |
+| `2:21` | **06 · Pre-Interview Cheatsheets & Code** | 6 Core Distributed Patterns, 45-min HLD/LLD blueprints, Latency Numbers & 23 GoF Code Explorer |
+| `2:47` | **Start Learning Free Today** | Live URL & open-source links |
 
 - **First system design?** Open **Learn → Design your first service**. Follow a request from the network to storage, estimate a workload in the lab, then sketch a URL shortener.
 - **Preparing for a design review?** Open **Practice → Design Reviews**. Pick a case, write down your assumptions, show your arithmetic, and describe how the system fails. Compare your answer with the worked design and mark the evidence you included.

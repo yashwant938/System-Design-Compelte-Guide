@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#141916">
+  <title>Beginner Platform Walkthrough · System Design Complete Guide</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f5f4ef;
+      --card: #ffffff;
+      --ink: #181e1a;
+      --muted: #556159;
+      --accent: #2e7d4b;
+      --accent-soft: #e3f2e7;
+      --line: #d7dcd3;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font: 16px/1.6 "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    main {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 28px 20px 64px;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--line);
+      flex-wrap: wrap;
+    }
+    .brand {
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      font-size: 1rem;
+    }
+    .actions { display: flex; gap: 10px; flex-wrap: wrap; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      padding: 7px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      background: var(--card);
+      color: var(--ink);
+      text-decoration: none;
+      font-size: 0.88rem;
+      font-weight: 600;
+    }
+    .btn-primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+    h1 {
+      font-size: clamp(1.75rem, 3.6vw, 2.7rem);
+      line-height: 1.15;
+      letter-spacing: -0.03em;
+      margin: 24px 0 8px;
+    }
+    .lead { color: var(--muted); margin: 0 0 20px; max-width: 72ch; }
+    .player-wrap {
+      background: #121714;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      box-shadow: 0 12px 32px rgba(20, 27, 22, 0.08);
+    }
+    video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #121714; }
+    .meta {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin: 12px 0 28px;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    .meta a { color: var(--accent); font-weight: 600; text-decoration: none; }
+    .meta a:hover { text-decoration: underline; }
+    h2 { font-size: 1.25rem; margin: 0 0 12px; letter-spacing: -0.015em; }
+    .chapters {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 10px;
+    }
+    .chapters button {
+      width: 100%;
+      text-align: left;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 12px 14px;
+      cursor: pointer;
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      color: var(--ink);
+      font: inherit;
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+    .chapters button:hover {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+    }
+    .ts {
+      font-family: ui-monospace, "Cascadia Code", Consolas, monospace;
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 2px 8px;
+      border-radius: 6px;
+      flex-shrink: 0;
+    }
+    .ch-title { font-weight: 600; display: block; line-height: 1.3; }
+    .ch-sub { font-size: 0.84rem; color: var(--muted); display: block; margin-top: 2px; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="brand">System Design Complete Guide</div>
+      <div class="actions">
+        <a class="btn" href="https://github.com/yashwant938/System-Design-Compelte-Guide">GitHub Repo</a>
+        <a class="btn btn-primary" href="https://system-design-guide.yashwant938.workers.dev/">Open Live Guide ↗</a>
+      </div>
+    </header>
+
+    <h1>Complete Beginner Walkthrough (3:04)</h1>
+    <p class="lead">
+      New to System Design? Watch how to set up your local workspace once, navigate all 14 modules and 100 interactive HLD &amp; LLD lessons, experiment in the 6 browser-based Design Lab simulators, practice with the 100-question mock exam, and review pre-interview cheatsheets.
+    </p>
+
+    <div class="player-wrap">
+      <video id="walkthrough" controls playsinline preload="metadata" poster="walkthrough-poster.jpg">
+        <source src="system-design-guide-walkthrough.mp4" type="video/mp4">
+        <track kind="captions" src="walkthrough-captions.vtt" srclang="en" label="English" default>
+        Your browser does not support embedded video. <a href="system-design-guide-walkthrough.mp4">Download the MP4</a>.
+      </video>
+    </div>
+
+    <div class="meta">
+      <span>1080p · 30 fps · Narrated + Burned-in &amp; WebVTT Captions</span>
+      <a href="system-design-guide-walkthrough.mp4" download>Download MP4 (1080p)</a>
+      <a href="walkthrough-captions.vtt" download>Download Captions (.vtt)</a>
+    </div>
+
+    <h2>Jump to a Chapter</h2>
+    <ul class="chapters">
+      <li><button type="button" data-t="0"><span class="ts">0:00</span><span><span class="ch-title">Why Visual System Design?</span><span class="ch-sub">Animated diagrams, dark &amp; light mode</span></span></button></li>
+      <li><button type="button" data-t="17.67"><span class="ts">0:18</span><span><span class="ch-title">01 · Set Up Your Workspace</span><span class="ch-sub">100% local &amp; private · Cross-device sync code</span></span></button></li>
+      <li><button type="button" data-t="35.43"><span class="ts">0:35</span><span><span class="ch-title">02 · Follow the 14-Module Roadmap</span><span class="ch-sub">100 lessons (81 HLD + 19 LLD) &amp; Ctrl+K search</span></span></button></li>
+      <li><button type="button" data-t="57.60"><span class="ts">0:58</span><span><span class="ch-title">03 · Learn Visually, Step by Step</span><span class="ch-sub">Animated packets, Key Ideas &amp; Engineering Vault</span></span></button></li>
+      <li><button type="button" data-t="85.77"><span class="ts">1:26</span><span><span class="ch-title">04 · Experiment in the Design Lab</span><span class="ch-sub">Consistent Hashing, Rate Limiter, Napkin Math &amp; Concurrency Lock</span></span></button></li>
+      <li><button type="button" data-t="115.83"><span class="ts">1:56</span><span><span class="ch-title">05 · Practice &amp; 60-Day Study Plan</span><span class="ch-sub">100-Q mock exam, Microsoft/FAANG rubrics &amp; milestones</span></span></button></li>
+      <li><button type="button" data-t="140.80"><span class="ts">2:21</span><span><span class="ch-title">06 · Pre-Interview Cheatsheets &amp; Code</span><span class="ch-sub">6 Core Patterns, 45-min blueprints &amp; 23 GoF explorer</span></span></button></li>
+      <li><button type="button" data-t="166.67"><span class="ts">2:47</span><span><span class="ch-title">Start Learning Free Today</span><span class="ch-sub">Live URL &amp; open-source repo</span></span></button></li>
+    </ul>
+  </main>
+  <script>
+    const v = document.getElementById('walkthrough');
+    document.querySelectorAll('[data-t]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        v.currentTime = parseFloat(btn.dataset.t);
+        v.play().catch(() => {});
+        v.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      });
+    });
+  </script>
+</body>
+</html>

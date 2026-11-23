@@ -1,0 +1,241 @@
+WEBVTT
+
+1
+00:00:00.303 --> 00:00:03.327
+Learning system design for the first time can feel
+
+2
+00:00:03.177 --> 00:00:05.002
+like drinking from a firehose
+
+3
+00:00:05.136 --> 00:00:09.087
+dozens of buzzwords dense textbooks and no clear place
+
+4
+00:00:08.950 --> 00:00:12.631
+to start So this interactive guide turns all of
+
+5
+00:00:12.481 --> 00:00:16.548
+it into a visual hands-on workspace you can actually click through
+
+6
+00:00:18.236 --> 00:00:19.288
+When you open the site
+
+7
+00:00:19.563 --> 00:00:21.582
+you only set up your workspace once
+
+8
+00:00:21.831 --> 00:00:24.095
+Type your name pick an interview track
+
+9
+00:00:24.241 --> 00:00:26.414
+and hit start There is no account
+
+10
+00:00:26.690 --> 00:00:29.817
+no password and nothing leaves your browser
+
+11
+00:00:30.195 --> 00:00:32.845
+and if you switch laptops later one sync code
+
+12
+00:00:32.708 --> 00:00:34.301
+carries all your progress with you
+
+13
+00:00:35.990 --> 00:00:37.094
+Not sure where to start
+
+14
+00:00:37.356 --> 00:00:39.413
+Open the curriculum map on the left
+
+15
+00:00:39.689 --> 00:00:42.815
+One hundred lessons are organized into fourteen
+
+16
+00:00:42.665 --> 00:00:46.024
+modules eighty-one covering High-Level Design
+
+17
+00:00:46.184 --> 00:00:49.207
+and nineteen covering Low-Level Design and machine
+
+18
+00:00:49.070 --> 00:00:51.488
+coding Start at Module One
+
+19
+00:00:51.828 --> 00:00:55.895
+Foundations or hit Control K anytime to jump straight
+
+20
+00:00:55.745 --> 00:00:56.707
+to any topic
+
+21
+00:00:58.170 --> 00:01:02.212
+Every lesson breaks a big topic into bite-sized steps
+
+22
+00:01:02.461 --> 00:01:05.769
+On the left an animated diagram shows data
+
+23
+00:01:05.876 --> 00:01:07.482
+moving in real time
+
+24
+00:01:07.745 --> 00:01:10.408
+On the right plain-English explanations
+
+25
+00:01:10.567 --> 00:01:14.274
+and Key Idea callouts explain the why behind every
+
+26
+00:01:14.124 --> 00:01:17.573
+hop Use your arrow keys to step forward
+
+27
+00:01:17.706 --> 00:01:20.653
+scroll down to the Engineering Vault for trade-offs
+
+28
+00:01:20.593 --> 00:01:23.655
+and common traps and mark the lesson complete to
+
+29
+00:01:23.518 --> 00:01:24.647
+track your mastery
+
+30
+00:01:26.297 --> 00:01:28.329
+Reading concepts is one thing
+
+31
+00:01:28.462 --> 00:01:31.280
+but seeing them break is how they actually stick
+
+32
+00:01:31.517 --> 00:01:34.669
+Switch to the Design Lab for six live simulators
+
+33
+00:01:34.519 --> 00:01:36.280
+running right in your browser
+
+34
+00:01:36.542 --> 00:01:39.643
+Add servers to a Consistent Hashing ring to see
+
+35
+00:01:39.687 --> 00:01:41.679
+why keys barely move
+
+36
+00:01:42.006 --> 00:01:45.107
+Fire traffic bursts at three rate limiters
+
+37
+00:01:45.382 --> 00:01:48.406
+Estimate Twitter's scale with one click in the Napkin
+
+38
+00:01:48.256 --> 00:01:51.396
+Math calculator Or race two users for the same
+
+39
+00:01:51.259 --> 00:01:54.708
+movie seat to watch atomic locks stop double-booking
+
+40
+00:01:56.390 --> 00:01:59.066
+Once a few modules click head to Practice
+
+41
+00:01:59.328 --> 00:02:02.816
+Test your intuition against a hundred real-world mock
+
+42
+00:02:02.679 --> 00:02:05.973
+exam questions every choice gives immediate
+
+43
+00:02:06.055 --> 00:02:10.535
+senior-level feedback Compare what Microsoft Google
+
+44
+00:02:10.656 --> 00:02:13.770
+Amazon and Meta actually look for in their rubrics
+
+45
+00:02:14.019 --> 00:02:16.927
+and check off milestones along the built-in sixty-day
+
+46
+00:02:16.777 --> 00:02:19.685
+study plan so you never wonder what to study next
+
+47
+00:02:21.370 --> 00:02:22.499
+Right before an interview
+
+48
+00:02:22.852 --> 00:02:25.154
+or whenever you need a quick refresher
+
+49
+00:02:25.532 --> 00:02:29.188
+open Cheatsheets You get the six core patterns behind
+
+50
+00:02:29.166 --> 00:02:31.688
+almost every HLD question
+
+51
+00:02:31.950 --> 00:02:35.412
+forty-five-minute pacing blueprints latency numbers
+
+52
+00:02:35.494 --> 00:02:37.100
+and clear decision tables
+
+53
+00:02:37.349 --> 00:02:39.226
+Need low-level design code
+
+54
+00:02:39.489 --> 00:02:42.152
+Jump straight into the interactive explorer
+
+55
+00:02:42.311 --> 00:02:45.554
+for all twenty-three Gang of Four patterns
+
+56
+00:02:47.223 --> 00:02:50.698
+Everything is free open source and ready in your
+
+57
+00:02:50.548 --> 00:02:52.914
+browser no sign-up required
+
+58
+00:02:53.164 --> 00:02:55.492
+Open the guide start with Lesson One
+
+59
+00:02:55.754 --> 00:02:58.005
+and build your system design intuition
+
+60
+00:02:58.112 --> 00:02:59.912
+one interactive step at a time
