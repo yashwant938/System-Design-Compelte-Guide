@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102925">
+  <title>Your first system design session · System Design Guide</title>
+  <style>
+    :root { color-scheme: light; --ink: #172f28; --muted: #50655b; --paper: #f7f4ea; --line: #cbd3c6; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.55 "Space Grotesk", "Segoe UI", sans-serif; }
+    a { color: #20593d; text-underline-offset: .19em; }
+    a:focus-visible, video:focus-visible { outline: 3px solid #21774a; outline-offset: 4px; }
+    main { width: min(1080px, 92%); margin: clamp(24px, 5vw, 64px) auto 60px; }
+    nav { display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--line); padding-bottom: 14px; gap: 18px; }
+    nav strong, time { font-family: "JetBrains Mono", Consolas, monospace; }
+    nav strong { font-size: .86rem; letter-spacing: .06em; }
+    h1 { font-size: clamp(2.1rem, 5vw, 4.25rem); line-height: 1.06; letter-spacing: -.04em; margin: .7em 0 .25em; }
+    p { margin: 0 0 1.1rem; color: var(--muted); }
+    video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #102925; border-radius: 12px; }
+    .files { display: flex; flex-wrap: wrap; gap: .5rem 1.2rem; margin: .65em 0 1.6em; font-size: .9rem; }
+    h2 { font-size: 1.3rem; margin: .7em 0 .4em; }
+    ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 285px), 1fr)); column-gap: 1.6rem; }
+    li { border-top: 1px solid var(--line); }
+    li a { display: flex; gap: .8rem; align-items: baseline; padding: .75em .2em; text-decoration: none; font-size: 1rem; }
+    li a:hover, li a:focus-visible { text-decoration: underline; }
+    time { font-size: .83em; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main>
+    <nav aria-label="Guide"><strong>SYSTEM DESIGN GUIDE</strong><a href="https://system-design-guide.yashwant938.workers.dev/">Open the guide ↗</a></nav>
+    <h1>Your first system design session</h1>
+    <p>Follow a web request, change a traffic estimate, and draw the service behind a short link.</p>
+    <video controls playsinline preload="metadata" poster="poster.jpg" aria-label="Narrated beginner walkthrough">
+      <source src="first-session.mp4" type="video/mp4">
+      <track kind="captions" src="english.vtt" srclang="en" label="English">
+      <a href="first-session.mp4">Download the walkthrough video</a>
+    </video>
+    <div class="files"><a href="first-session.mp4" download>Download video</a><a href="english.vtt" download>English captions</a></div>
+    <h2>Chapters</h2>
+    <ol aria-label="Video chapters">
+      <li><a href="first-session.mp4#t=0"><time datetime="PT0S">0:00</time> Your first system design session</a></li>
+      <li><a href="first-session.mp4#t=15.4"><time datetime="PT15S">0:15</time> Set up your workspace</a></li>
+      <li><a href="first-session.mp4#t=28.6"><time datetime="PT28S">0:28</time> Follow one web request</a></li>
+      <li><a href="first-session.mp4#t=73.667"><time datetime="PT1M13S">1:13</time> Estimate traffic in the lab</a></li>
+      <li><a href="first-session.mp4#t=120.067"><time datetime="PT2M">2:00</time> Read the URL shortener design</a></li>
+      <li><a href="first-session.mp4#t=151.6"><time datetime="PT2M31S">2:31</time> Plan your next session</a></li>
+      <li><a href="first-session.mp4#t=172.534"><time datetime="PT2M52S">2:52</time> Try it yourself</a></li>
+    </ol>
+  </main>
+  <script>
+    const player = document.querySelector('video');
+    for (const link of document.querySelectorAll('ol a')) {
+      link.addEventListener('click', event => {
+        if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        player.currentTime = Number(link.hash.slice(3));
+        player.play().catch(() => player.focus());
+      });
+    }
+  </script>
+</body>
+</html>
